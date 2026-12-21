@@ -1,0 +1,47 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org" lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hello World</title>
+  </head>
+  <body>
+    <h1>勉強用アプリ</h1>
+    <form>
+      <p>顧客名：<input type="text" name="kokyakumei" id="kokyakumei" /></p>
+      <p>
+        種別：<input
+          type="radio"
+          name="shubetsu"
+          id="shubetsu1"
+          value="1"
+        />個人<input
+          type="radio"
+          name="shubetsu"
+          id="shubetsu2"
+          value="2"
+        />法人
+      </p>
+      <p class="kaishamei">
+        会社名：<input type="text" name="kaishamei" id="kaishamei" />
+      </p>
+      <table>
+        <tr>
+          <th>品名</th>
+          <th>単価</th>
+          <th>数量</th>
+          <th>小計</th>
+        </tr>
+        <tr>
+          <td><input type="text" name="hinmei" /></td>
+          <td><input type="text" name="tanka" /></td>
+          <td><input type="text" name="suuryo" /></td>
+          <td><span class="shoukei">0</span></td>
+        </tr>
+      </table>
+      <p>合計：<span class="goukei">0</span></p>
+      <p>消費税：<span class="shouhizei">0</span></p>
+    </form>
+    <script th:src="@{/js/hello.js}"></script>
+  </body>
+</html>
